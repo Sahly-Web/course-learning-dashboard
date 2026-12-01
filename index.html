@@ -1,56 +1,55 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Course Learning Dashboard | Sahly Web</title><style>
-:root{--bg:#f4f7fb;--card:#fff;--tx:#0f1b2d;--mut:#64748b;--pri:#0ea5e9;--pri2:#0369a1;--bd:#e2e8f0;--ok:#16a34a;--bad:#dc2626;--sh:0 4px 20px rgba(15,27,45,.08)}
-[data-theme=dark]{--bg:#050d1f;--card:#0d1a33;--tx:#e6f0ff;--mut:#8aa0c0;--bd:#1b2c4d;--sh:0 4px 20px rgba(0,0,0,.4)}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5}
-header{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;background:var(--card);border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:5}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700}.brand i{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#22d3ee,#0369a1);display:inline-block}
-main{max-width:1100px;margin:0 auto;padding:24px}h1{margin:0 0 4px;font-size:26px}p.sub{margin:0 0 20px;color:var(--mut)}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;box-shadow:var(--sh)}
-.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.g3{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.g4{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
-label{display:block;font-size:13px;color:var(--mut);margin:10px 0 4px}
-input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit}
-button{cursor:pointer;border:0;border-radius:10px;padding:10px 16px;font:inherit;font-weight:600;background:var(--pri);color:#fff}button:hover{background:var(--pri2)}
-button.ghost{background:transparent;color:var(--tx);border:1px solid var(--bd)}button.ghost:hover{background:var(--bg)}button.bad{background:var(--bad)}button.sm{padding:5px 10px;font-size:13px}
-table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--bd);font-size:14px}th{color:var(--mut);font-weight:600}
-.pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;background:var(--bg);border:1px solid var(--bd)}
-.stat{font-size:26px;font-weight:700}.mut{color:var(--mut)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.sp{justify-content:space-between}
-.ok{color:var(--ok)}.neg{color:var(--bad)}.bar{height:8px;background:var(--bd);border-radius:9px;overflow:hidden}.bar>b{display:block;height:100%;background:var(--pri)}
-footer{text-align:center;color:var(--mut);padding:30px;font-size:13px}
-@media print{header,footer,.noprint{display:none!important}body{background:#fff;color:#000}}
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>لوحة تعلم الدورات — نموذج تجريبي | Sahly Web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap">
+<style>
+:root{--navy:#0D3B66;--blue:#3A86FF;--ice:#F4F8FC;--ice2:#E0F0FF;--ink:#0f2745;--mut:#4a6684;--bd:#dce8f4;--bad:#c0392b;--sh:0 14px 34px -18px rgba(13,59,102,.25);--ease:cubic-bezier(.22,.61,.2,1)}
+*{box-sizing:border-box}body{margin:0;font-family:Cairo,"Segoe UI",Tahoma,sans-serif;background:var(--ice);color:var(--ink);line-height:1.7;overflow-x:hidden}
+button{font:inherit;cursor:pointer}bdi{unicode-bidi:isolate}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demobar{background:var(--navy);color:#fff;text-align:center;font-size:13px;font-weight:600;padding:7px 14px}.demobar a{color:#bcd8ff;text-decoration:underline}
+header.top{background:#fff;border-bottom:1px solid var(--bd)}.topin{display:flex;align-items:center;gap:10px;padding-block:12px;flex-wrap:wrap}.brand{font-weight:900;font-size:20px;color:var(--navy);flex:1;white-space:nowrap}.brand span{color:var(--blue)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid transparent;font-weight:700;font-size:15px;transition:transform .25s var(--ease),background .25s}.btn:hover{transform:translateY(-2px)}.btn.pri{background:var(--blue);color:#fff}.btn.pri:hover{background:var(--navy)}.btn.ghost{background:#fff;color:var(--navy);border-color:var(--bd)}.btn.sm{min-height:36px;padding:0 14px;font-size:13.5px}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.hero{background:linear-gradient(135deg,var(--navy),#14508f);color:#fff;padding:30px 0 64px}.hero h1{margin:0 0 4px;font-size:clamp(26px,4vw,38px);font-weight:900}.hero p{margin:0;color:#cfe2fb}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:-44px}.k{background:#fff;border:1px solid var(--bd);border-radius:16px;padding:14px 16px;box-shadow:var(--sh)}.k small{color:var(--mut);font-weight:600}.k b{display:block;font-size:24px;color:var(--navy);font-weight:900}
+h2.sec{margin:26px 0 12px;color:var(--navy);font-size:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}.cc{background:#fff;border:1px solid var(--bd);border-radius:18px;padding:18px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:6px;text-align:right;transition:transform .3s var(--ease)}.cc:hover{transform:translateY(-3px)}
+.ic{width:46px;height:46px;border-radius:14px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px}.cc h3{margin:4px 0 0;color:var(--navy);font-size:18px}.cc small{color:var(--mut)}
+.bar{height:10px;background:var(--ice2);border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);border-radius:999px;transition:width .5s var(--ease)}
+.det{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin:10px 0 60px;align-items:start}.det>*{min-width:0}.card{background:#fff;border:1px solid var(--bd);border-radius:18px;padding:20px;box-shadow:var(--sh)}.card h2{margin:0 0 10px;color:var(--navy);font-size:20px}
+.ls{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--bd)}.ls .n{width:34px;height:34px;border-radius:50%;background:var(--ice2);color:var(--navy);font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}.ls.done .n{background:var(--blue);color:#fff}.ls div{flex:1;min-width:0}.ls b{display:block;color:var(--navy)}.ls small{color:var(--mut)}
+.q{margin-bottom:14px}.q b{display:block;margin-bottom:6px;color:var(--navy)}.q label{display:flex;gap:8px;align-items:center;border:1.5px solid var(--bd);border-radius:12px;padding:9px 12px;margin-bottom:6px;cursor:pointer}.q label.on{border-color:var(--blue);background:var(--ice2)}.q input{accent-color:var(--blue)}.err{color:var(--bad);font-size:13px;min-height:18px}.res{background:var(--ice2);border-radius:14px;padding:14px;color:var(--navy);font-weight:700}
+.back{border:0;background:none;color:var(--blue);font-weight:700;padding:0;margin-top:22px}
+footer.pg{background:var(--navy);color:#bcd0e8;padding:24px 0;font-size:13.5px;text-align:center}footer.pg a{color:#fff}
+@media(max-width:860px){.kp{grid-template-columns:1fr 1fr}.k b{font-size:19px}.det{grid-template-columns:1fr}.brand{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<div dir="rtl" lang="ar" style="background:#0D3B66;color:#fff;text-align:center;font:600 13px/1.6 Tahoma,Arial,sans-serif;padding:6px 12px">نموذج تجريبي من سهلي ويب — المحتوى والبيانات للعرض فقط · <a href="https://sahly-web.github.io/sahlyweb/" style="color:#9fc6ff">الموقع الرئيسي</a></div><header><div class="brand"><i></i><span>Sahly Web</span></div><button id="tt" class="ghost sm" title="Day / night">Day / Night</button></header>
-<main><h1>Course Learning Dashboard</h1><p class="sub">Complete lessons, take a quick quiz and watch your progress grow.</p>
-<div class="grid g4"><div class=card><div class=mut>Overall progress</div><div class=stat id="op"></div><div class=bar><b id="ob"></b></div></div><div class=card><div class=mut>Lessons done</div><div class=stat id="ld"></div></div><div class=card><div class=mut>Quiz score</div><div class=stat id="qs"></div></div></div><br>
-<div class="grid g2"><div id="cs"></div><div class="card"><h3>Quick quiz</h3><div id="qz"></div></div></div></main><footer>Built by Sahly Web. Fast, modern websites and web systems. · <a href="https://sahly-web.github.io/sahlyweb/NOTICE" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">الرخص والاعتمادات</a></footer>
-<script>const K='lms_';
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const APP='course-learning-dashboard',API='https://script.google.com/macros/s/AKfycbwpT0Amo_Xc-Fg2Ik3J-rYIIhc0HmmiUy5IYveNik9T4Whx3B68ebyV0zc1dE0thWKNbQ/exec',SHEET='https://docs.google.com/spreadsheets/d/1xKAXdb952brC8t8-A---TORYSFQ10qbDeSAA7ItjsVY/edit';
-const store=(()=>{
-const lk=k=>'sw_'+K+k,cache={},pushed={},dirty={},canon=v=>JSON.stringify(v,(a,x)=>x&&typeof x=='object'&&!Array.isArray(x)?Object.keys(x).sort().reduce((o,y)=>(o[y]=x[y],o),{}):x);
-let ready=false,timer=null,busy=false,state='load';
-const sx=document.createElement('a');sx.id='sx';sx.target='_blank';sx.rel='noopener';sx.href=SHEET;sx.style.cssText='font-size:12px;color:var(--mut);margin-right:12px;text-decoration:none;border:1px solid var(--bd);border-radius:99px;padding:3px 10px;white-space:nowrap';sx.title='Demo data is saved to a public Google Sheet. Please do not enter real personal data. Click to open the sheet.';
-const hd=document.querySelector('header');const tt=document.getElementById('tt');const wrap=document.createElement('div');wrap.style.cssText='display:flex;align-items:center';tt.parentNode.insertBefore(wrap,tt);wrap.appendChild(sx);wrap.appendChild(tt);
-function show(s){state=s;sx.textContent={load:'\u2601 Connecting to Google Sheets...',ok:'\u2601 Saved to Google Sheets \u2713',save:'\u2601 Saving to Google Sheets...',off:'\u2601 Offline: saved in this browser'}[s]}
-show('load');
-const rd=(k,d)=>{try{const v=localStorage.getItem(lk(k));return v==null?d:JSON.parse(v)}catch(e){return d}};
-async function api(body){const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);try{const r=await fetch(body?API:API+'?app='+APP,body?{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body),signal:c.signal}:{signal:c.signal});return await r.json()}finally{clearTimeout(t)}}
-async function flush(){if(busy||!ready)return;busy=true;try{for(const k of Object.keys(dirty)){const v=cache[k];delete dirty[k];if(v==null)continue;const c=canon(v);if(pushed[k]===c)continue;show('save');const r=await api({app:APP,key:k,data:v});if(!r.ok)throw new Error(r.error);pushed[k]=c}show('ok')}catch(e){show('off');console.warn('Sheets sync failed',e)}busy=false;if(Object.keys(dirty).length&&state!='off')timer=setTimeout(flush,700)}
-function q(){clearTimeout(timer);timer=setTimeout(flush,700)}
-(async()=>{try{const r=await api();if(!r.ok)throw new Error(r.error);let adopt=false;for(const k of Object.keys(r.data)){const rv=r.data[k];if(rv==null){if(cache[k]!=null)dirty[k]=1;continue}pushed[k]=canon(rv);if(canon(rv)!==canon(cache[k]??null)){if(!sessionStorage.getItem('swrl_'+APP)){localStorage.setItem(lk(k),JSON.stringify(rv));adopt=true}else{dirty[k]=1}}}
-if(adopt){sessionStorage.setItem('swrl_'+APP,'1');location.reload();return}ready=true;show('ok');if(Object.keys(dirty).length)flush()}catch(e){ready=false;show('off');console.warn('Sheets load failed',e)}})();
-return{get:(k,d)=>{const v=rd(k,d);if(cache[k]===undefined)cache[k]=v;return v},set:(k,v)=>{cache[k]=v;localStorage.setItem(lk(k),JSON.stringify(v));dirty[k]=1;if(ready)q()},retry:()=>{ready=true;flush()}}})();
-const uid=()=>Math.random().toString(36).slice(2,9),money=n=>'$'+Number(n).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function theme(t){document.documentElement.dataset.theme=t;localStorage.setItem('sw_theme',t)}
-theme(localStorage.getItem('sw_theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
-$('#tt').onclick=()=>theme(document.documentElement.dataset.theme=='dark'?'light':'dark');
-function csv(name,rows){const t=rows.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(',')).join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download=name;a.click()}
-
-
-const C=[['HTML and CSS Basics',['Page structure','Flexbox','Grid','Responsive design']],['JavaScript Essentials',['Variables and functions','DOM events','Fetch and APIs','Local storage']],['Web Business Skills',['Pricing a project','Writing proposals','Client communication']]];
-let D=store.get('d',{}),QS=store.get('q',null);
-const Q=[['Which CSS layout is best for two-dimensional layouts?',['Flexbox','Grid','Float'],1],['Which method stores data in the browser?',['localStorage','console.log','alert'],0],['What does API stand for?',['Application Programming Interface','Apple Program Index','Auto Page Input'],0]];
-function draw(){store.set('d',D);const all=C.flatMap((c,i)=>c[1].map((l,j)=>i+'-'+j)),dn=all.filter(k=>D[k]).length,p=Math.round(dn/all.length*100);$('#op').textContent=p+'%';$('#ob').style.width=p+'%';$('#ld').textContent=dn+' / '+all.length;$('#qs').textContent=QS==null?'-':QS+' / '+Q.length;
-$('#cs').innerHTML=C.map((c,i)=>{const d=c[1].filter((l,j)=>D[i+'-'+j]).length;return `<div class=card style="margin-bottom:14px"><div class="row sp"><b>${c[0]}</b><span class=pill>${d}/${c[1].length}</span></div><div class=bar style="margin:8px 0"><b style="width:${d/c[1].length*100}%"></b></div>${c[1].map((l,j)=>`<label style="display:flex;gap:8px;align-items:center;color:var(--tx);margin:6px 0"><input type=checkbox style="width:auto" data-k=${i}-${j} ${D[i+'-'+j]?'checked':''}> ${l}</label>`).join('')}</div>`}).join('');$$('[data-k]').forEach(x=>x.onchange=()=>{D[x.dataset.k]=x.checked;draw()})}
-$('#qz').innerHTML=Q.map((q,i)=>`<p><b>${i+1}. ${q[0]}</b></p>${q[1].map((o,j)=>`<label style="color:var(--tx)"><input type=radio name=q${i} value=${j} style="width:auto"> ${o}</label>`).join('')}`).join('')+'<p><button id=sb>Submit quiz</button></p>';
-$('#sb').onclick=()=>{QS=Q.filter((q,i)=>$(`input[name=q${i}]:checked`)?.value==q[2]).length;store.set('q',QS);draw()};draw();</script></body></html>
+<div class="demobar">نموذج تجريبي دورات ودروس وبيانات وهمية للعرض فقط، وتُحفظ في متصفحك · <a href="https://sahly-web.github.io/sahlyweb/">سهلي ويب</a></div>
+<header class="top"><div class="wrap topin"><div class="brand">أكاديمية <span>سهلي</span></div><button class="btn ghost sm" id="rs">إعادة الضبط</button></div></header>
+<section class="hero"><div class="wrap"><h1>أهلا يوسف، كمل من حيث وقفت</h1><p>تابع تقدمك في الدورات، علّم الدروس المكتملة، وحل اختبار كل دورة.</p></div></section>
+<div class="wrap"><div class="kp"><div class="k"><small>الدورات</small><b id="k1">0</b></div><div class="k"><small>دروس مكتملة</small><b id="k2">0</b></div><div class="k"><small>التقدم الكلي</small><b id="k3">0%</b></div><div class="k"><small>هدف الأسبوع (٥ دروس)</small><b id="k4">0/5</b></div></div>
+<div id="v"></div></div>
+<footer class="pg">نموذج تجريبي من <a href="https://sahly-web.github.io/sahlyweb/">سهلي ويب</a> · الدورات والدرجات وهمية</footer>
+<script>
+const $=s=>document.querySelector(s);
+const C=[
+{id:1,t:'أساسيات التسويق الرقمي',a:'م',L:['ما هو التسويق الرقمي','تحديد الجمهور المستهدف','إعلانات السوشيال ميديا','قياس النتائج'],Q:[{q:'أول خطوة في أي حملة؟',o:['تحديد الجمهور','طباعة منشورات','تغيير الشعار'],c:0},{q:'نقيس نجاح الحملة عن طريق؟',o:['الإحصائيات','التخمين','عدد الألوان'],c:0}]},
+{id:2,t:'مقدمة في تصميم المواقع',a:'ت',L:['مبادئ التصميم','الألوان والخطوط','تصميم الموبايل','الاختبار والنشر','مشروع تطبيقي'],Q:[{q:'ما أهمية تصميم الموبايل؟',o:['معظم الزوار من الموبايل','لا أهمية','للطباعة فقط'],c:0},{q:'التباين بين الخط والخلفية يخدم؟',o:['سهولة القراءة','زيادة الحجم','تقليل الصور'],c:0}]},
+{id:3,t:'إدارة المشاريع الصغيرة',a:'إ',L:['تحديد الهدف','تقسيم المهام','متابعة الوقت'],Q:[{q:'تقسيم المشروع لمهام صغيرة يساعد على؟',o:['المتابعة والتنفيذ','تأخير التسليم','إلغاء الخطة'],c:0},{q:'الجدول الزمني يوضح؟',o:['مواعيد التسليم','لون الموقع','عدد الزوار'],c:0}]},
+{id:4,t:'مهارات التواصل مع العملاء',a:'و',L:['الاستماع الجيد','صياغة الرسائل','التعامل مع الشكاوى','المتابعة بعد البيع'],Q:[{q:'عند شكوى عميل نبدأ بـ؟',o:['الاستماع له','الدفاع عن النفس','تجاهل الرسالة'],c:0},{q:'المتابعة بعد البيع تبني؟',o:['الثقة','المشاكل','التأخير'],c:0}]}];
+const seed=()=>({d:{1:[0,1],2:[0],3:[],4:[0,1,2,3]},sc:{4:100},w:3});
+let S=JSON.parse(localStorage.getItem('sw_course')||'null')||seed(),cur=null,ans={};const save=()=>localStorage.setItem('sw_course',JSON.stringify(S));
+const pc=c=>Math.round((S.d[c.id]||[]).length/c.L.length*100);
+function kp(){const tot=C.reduce((a,c)=>a+c.L.length,0),dn=C.reduce((a,c)=>a+(S.d[c.id]||[]).length,0);$('#k1').textContent=C.length;$('#k2').textContent=dn;$('#k3').textContent=Math.round(dn/tot*100)+'%';$('#k4').textContent=Math.min(5,S.w)+'/5'}
+function home(){cur=null;kp();$('#v').innerHTML='<h2 class="sec">دوراتي</h2><div class="grid">'+C.map(c=>`<button class="cc" data-c="${c.id}"><div class="ic">${c.a}</div><h3>${c.t}</h3><small>${c.L.length} دروس · ${(S.d[c.id]||[]).length} مكتمل${S.sc[c.id]!=null?' · الاختبار: <bdi>'+S.sc[c.id]+'%</bdi>':''}</small><div class="bar"><i style="width:${pc(c)}%"></i></div><small><bdi>${pc(c)}%</bdi></small></button>`).join('')+'</div>'}
+function course(id){cur=C.find(c=>c.id==id);ans={};kp();const d=S.d[id]||[],all=d.length==cur.L.length;
+$('#v').innerHTML=`<button class="back" data-h>→ كل الدورات</button><h2 class="sec">${cur.t}</h2><div class="det"><div class="card"><h2>الدروس <bdi>(${d.length}/${cur.L.length})</bdi></h2><div class="bar" style="margin-bottom:6px"><i style="width:${pc(cur)}%"></i></div>${cur.L.map((l,i)=>`<div class="ls ${d.includes(i)?'done':''}"><span class="n">${d.includes(i)?'✓':i+1}</span><div><b>${l}</b><small>${10+i*3} دقيقة</small></div><button class="btn ${d.includes(i)?'ghost':'pri'} sm" data-l="${i}">${d.includes(i)?'إلغاء التعليم':'تم الدرس'}</button></div>`).join('')}</div>
+<div class="card"><h2>اختبار الدورة</h2>${all?(S.sc[id]!=null?`<div class="res">آخر نتيجة: <bdi>${S.sc[id]}%</bdi></div><div style="height:10px"></div>`:'')+`<form id="qf" novalidate>${cur.Q.map((q,i)=>`<div class="q"><b>${i+1}. ${q.q}</b>${q.o.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}">${o}</label>`).join('')}</div>`).join('')}<div class="err" id="qe"></div><button class="btn pri" style="width:100%" type="submit">${S.sc[id]!=null?'إعادة الاختبار':'إرسال الإجابات'}</button></form>`:'<p style="color:var(--mut)">أكمل كل دروس الدورة أولا لفتح الاختبار.</p>'}</div></div>`}
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+if(t.dataset.c)course(+t.dataset.c);if(t.dataset.h!==undefined)home();
+if(t.dataset.l!==undefined){const l=+t.dataset.l,d=S.d[cur.id]=S.d[cur.id]||[],i=d.indexOf(l);if(i<0){d.push(l);S.w++}else{d.splice(i,1);S.w=Math.max(0,S.w-1);delete S.sc[cur.id]}save();course(cur.id)}
+if(t.id=='rs'){S=seed();save();home()}});
+document.addEventListener('change',e=>{if(e.target.type=='radio'){e.target.closest('.q').querySelectorAll('label').forEach(l=>l.classList.toggle('on',l.querySelector('input').checked))}});
+document.addEventListener('submit',e=>{if(e.target.id!='qf')return;e.preventDefault();const a=cur.Q.map((q,i)=>{const r=document.querySelector(`[name=q${i}]:checked`);return r?+r.value:null});
+if(a.includes(null)){$('#qe').textContent='جاوب على كل الأسئلة قبل الإرسال';return}
+S.sc[cur.id]=Math.round(cur.Q.filter((q,i)=>a[i]==q.c).length/cur.Q.length*100);save();course(cur.id)});
+home();
+</script></body></html>
